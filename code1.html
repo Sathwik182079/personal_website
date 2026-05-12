@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tarra Sathwik | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <nav>
+    <a href="#home" class="nav-brand">Tarra Sathwik</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-resume" href="sathwik_cv.pdf" target="_blank">Resume ↗</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+ <section id="home">
+  <div class="hero-inner">
+    <div>
+      <h1 class="hero-name">Tarra Sathwik</h1>
+      <p class="hero-title">B.Tech — Electronics &amp; Communication · IIT Bhubaneswar</p>
+      <p class="hero-desc">
+        Undergraduate engineer with a focus on GPU architecture, parallel computing,
+        and low-level systems. Interested in high-performance computing and digital design.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-gold">View Projects</a>
+        <a href="#contact" class="btn-ghost">Contact Me</a>
+      </div>
+    </div>
+    <img src="your_photo.jpeg" alt="Tarra Sathwik" class="hero-photo"/>
+  </div>
+</section>
+
+<div class="page">
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div>
+      <div class="section-header">
+        <span class="section-tag">About</span>
+        <h2>Who I am</h2>
+      </div>
+      <div class="about-text">
+        <p>
+          I am a fourth-year undergraduate at IIT Bhubaneswar, pursuing B.Tech in
+          Electronics and Communication Engineering. My academic interests are centred
+          around hardware architecture, GPU computing, and digital systems design.
+        </p>
+        <p>
+          I enjoy working close to the hardware — understanding how processors and memory
+          hierarchies behave, and writing software that takes full advantage of that knowledge.
+        </p>
+        
+      </div>
+    </div>
+
+    <div>
+      <div class="section-header">
+        <span class="section-tag">Education</span>
+        <h2>Academics</h2>
+      </div>
+      <div class="edu-card">
+        <div class="edu-school">Indian Institute of Technology, Bhubaneswar</div>
+        <div class="edu-course">B.Tech · Electronics &amp; Communication Engineering</div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-header">
+      <span class="section-tag">Skills</span>
+      <h2>Technical Skills</h2>
+    </div>
+ 
+    <div class="skills-grid">
+      <div class="skill-card">Verilog</div>
+      <div class="skill-card">Arduino</div>
+      <div class="skill-card">CUDA</div>
+      <div class="skill-card">MATLAB</div>
+      <div class="skill-card">LTSpice</div>
+      <div class="skill-card">Logisim</div>
+      <div class="skill-card">KiCad</div>
+      <div class="skill-card">Vivado</div>
+      <div class="skill-card">GPU Architecture</div>
+      <div class="skill-card">Parallel Programming</div>
+      <div class="skill-card">IC Design</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header">
+      <span class="section-tag">Projects</span>
+      <h2>Work &amp; Projects</h2>
+    </div>
+    <div class="project-list">
+
+      <div class="project-entry">
+        <span class="p-num">01</span>
+        <div>
+          <div class="p-title">Student Portal</div>
+          <p class="p-desc">
+            A console-based application in C to manage student details, course information,
+            and academic records. Features include administrator and personal student logins,
+            a CGPA calculator, mess fee management, issue slip tracking, and preferential
+            daily menu voting by students.
+          </p>
+          <div class="p-tags">
+            <span class="p-tag">C</span>
+            <span class="p-tag">File I/O</span>
+            <span class="p-tag">CLI Application</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-entry">
+        <span class="p-num">02</span>
+        <div>
+          <div class="p-title">GPU Performance Benchmarking — NVIDIA H100</div>
+          <p class="p-desc">
+            Developed CUDA benchmarking scripts to analyse and optimise parallel computing
+            performance on NVIDIA H100 GPUs. Applied microbenchmark methodologies to measure
+            the structure of GPU memory caching hierarchies. Part of an ongoing research effort
+            targeting a paper on GPU performance characterisation, under Dr. Devashree Tripathy
+            at IIT Bhubaneswar.
+          </p>
+          <div class="p-tags">
+            <span class="p-tag">CUDA</span>
+            <span class="p-tag">C++</span>
+            <span class="p-tag">NVIDIA H100</span>
+            <span class="p-tag">HPC</span>
+            <span class="p-tag">Research</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-entry">
+        <span class="p-num">03</span>
+        <div>
+          <div class="p-title">Digital IC Design — Vivado &amp; Verilog</div>
+          <p class="p-desc">
+            Electronics course projects covering digital integrated circuit design using
+            Verilog HDL on the Vivado platform. Includes design and simulation of
+            combinational and sequential logic circuits.
+          </p>
+          <div class="p-tags">
+            <span class="p-tag">Verilog</span>
+            <span class="p-tag">Vivado</span>
+            <span class="p-tag">FPGA</span>
+            <span class="p-tag">Digital Logic</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-entry">
+        <span class="p-num">04</span>
+        <div>
+          <div class="p-title">Arduino Embedded Systems</div>
+          <p class="p-desc">
+            Hands-on embedded systems projects using Arduino, covering microcontroller
+            programming, sensor interfacing, and hardware-software co-design for
+            practical applications.
+          </p>
+          <div class="p-tags">
+            <span class="p-tag">Arduino</span>
+            <span class="p-tag">Embedded C</span>
+            <span class="p-tag">Electronics</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-header">
+      <span class="section-tag">Contact</span>
+      <h2>Get in Touch</h2>
+    </div>
+    <p class="contact-intro">
+      I am open to internship opportunities and conversations
+      around computing and systems. Feel free to reach out via email or any of the platforms below.
+    </p>
+    <a href="mailto:23ec01047@iitbbs.ac.in" class="contact-email-link">
+      23ec01047@iitbbs.ac.in
+    </a>
+ 
+   <div class="contact-cards">
+        <a href="https://github.com/Sathwik182079" target="_blank" class="contact-card">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/sathwik-tarra-368b7a2b8" target="_blank" class="contact-card">LinkedIn ↗</a>
+    </div>
+  </section>
+ 
+</div>
+ 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <span>© 2026 Tarra Sathwik · IIT Bhubaneswar</span>
+    <span>Electronics &amp; Computer Science Engineering</span>
+  </div>
+</footer>
+ 
+</body>
+</html>
+
+
+  <!-- CONTACT -->
+  <!-- <section id="contact">
+    <div class="section-header">
+      <span class="section-tag">Contact</span>
+      <h2>Get in Touch</h2>
+    </div>
+    <p class="contact-intro">
+      I am open to internship opportunities, research collaborations, and conversations
+      around computing and systems. Feel free to reach out via email or any of the platforms below.
+    </p>
+    <a href="mailto:23ec01047@iitbbs.ac.in" class="contact-email-link">
+      23ec01047@iitbbs.ac.in
+    </a>
+    <div class="contact-rows">
+      <a href="https://github.com/Sathwik182079" target="_blank" class="contact-row">
+        <span class="cr-label">GitHub</span>
+        <span class="cr-val">Sathwik182079 ↗</span>
+      </a>
+      <a href="https://linkedin.com/in/sathwik" target="_blank" class="contact-row">
+        <span class="cr-label">LinkedIn</span>
+        <span class="cr-val">Sathwik ↗</span>
+      </a>
+      <a href="https://leetcode.com/sathwik" target="_blank" class="contact-row">
+        <span class="cr-label">LeetCode</span>
+        <span class="cr-val">sathwik ↗</span>
+      </a>
+    </div>
+  </section>
+
+</div>
+
+<---FOOTER -->
+<!-- <footer>
+  <div class="footer-inner">
+    <span>© 2026 Tarra Sathwik · IIT Bhubaneswar</span>
+    <span>Electronics &amp; Communication Engineering</span>
+  </div>
+</footer>
+
+</body>
+</html> -->
